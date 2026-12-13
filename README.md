@@ -28,4 +28,5 @@ Az api/common.php kezeli a munkamenetet, CSRF-t, JSON válaszokat és zárolt f�
 ## Ellenőrzendő leadás előtt
 - [x] PHP 8.5 és HTTPS tárhelyen teljes próba
 - [x] Két külön fiók, mentés, betöltés, ranglista, kijelentkezés
-- [x] Új narrált videó és működő URL
+- [x] Új narrált videó
+- [ ] Működő URL
