@@ -1,0 +1,1 @@
+<?php declare(strict_types=1); require __DIR__.'/common.php'; method('POST'); csrf(); if(isset($_SESSION['user'])) fail('Már bejelentkeztél.',409); [$n,$p]=credentials(body()); store(function(array &$db) use($n,$p){if(isset($db['users'][$n])) fail('Foglalt név.',409); $db['users'][$n]=password_hash($p,PASSWORD_DEFAULT);}); reply(['ok'=>true],201);
