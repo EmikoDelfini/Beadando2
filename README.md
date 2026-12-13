@@ -5,7 +5,7 @@
 * **Neptun kód:** BX8WE0
 * **Szak / Képzés:** Programtervező informatikus BSc (ELTE IK)
 * **Bemutató videó linkje (OneDrive):** KITÖLTENDŐ – új full-stack bemutató
-* **A futtatható program linkje (Vercel, Netlify, Firebase, stb.):** 
+* **A futtatható program linkje:** 
 ---
 
 ## Hallgatói Nyilatkozat és AI Használat
