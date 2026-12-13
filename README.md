@@ -4,8 +4,8 @@
 * **Név:** Szalai Enikő
 * **Neptun kód:** BX8WE0
 * **Szak / Képzés:** Programtervező informatikus BSc (ELTE IK)
-* **Bemutató videó linkje (OneDrive):** KITÖLTENDŐ – új full-stack bemutató
-* **A futtatható program linkje:** 
+* **Bemutató videó linkje (OneDrive):** [Videó](https://ikelte-my.sharepoint.com/:v:/g/personal/bx8we0_inf_elte_hu/IQBx8SJ9pW1VR6Ahnkdn_uuGAS_-RvHmX5Mc9PmkfBxkN7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cPqfU1)
+* **A futtatható program linkje:** [Github](https://github.com/EmikoDelfini/Beadando2/tree/main) -> Tudom hogy nem lehet innen futattni a programot de a Caesar-t nem tudtam megoldani.
 ---
 
 ## Hallgatói Nyilatkozat és AI Használat
